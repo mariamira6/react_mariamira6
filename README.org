@@ -1,0 +1,32 @@
+* Buscador de usuarios de GitHub: versión en React
+En este caso práctico vamos a desarrollar una aplicación *React* para *buscar usuarios de GitHub*. La aplicación dispondrá de un *formulario* con un *campo de texto* para introducir el *nombre de usuario* y un botón de envío. Si el usuario no existe, se mostrará un mensaje indicándolo; si el usuario existe, se mostrará su *login*, la *imagen de avatar* y un *enlace* a su *página personal de GitHub*.
+
+Para obtener los datos se utilizará la *API de GitHub*. La URL a utilizar es ~https://api.github.com/users/{USER}~, siendo ~{USER}~ el nombre de usuario. Por ejemplo, los datos del usuario ~vuejs~ están disponibles en ~https://api.github.com/users/vuejs~ (petición ~GET~).
+
+Los datos devueltos por la API están en formato *JSON*. La petición a la URL indicada devuelve un *objeto* con un conjunto de propiedades. Las propiedades que almacenan la información pedida son:
+- ~login~ - Almacena el login del usario.
+- ~avatar_url~ - Almacena la ruta a la imagen de avatar del usuario.
+- ~html_url~ - Almacena la página personal de GitHub del usuario.
+
+  
+Para realizar la *petición* a la API de servidor debes utilizar el método ~fetch~ del navegador.
+
+** Lectura
+En primer lugar lee atentamente el tutorial [[https://developer.mozilla.org/es/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/React_getting_started][Primeros pasos en React]].
+
+** Requisitos de software
+Para poder realizar esta práctica y que funcione adecuadamente el entorno de test será necesario *instalar el siguiente software* en el equipo:
+- Navegador [[https://www.google.com/intl/es/chrome/][Chrome]].
+- Entorno de ejecución [[https://nodejs.org/es/][NodeJS]].
+  
+** Claves de resolución
+- Los *datos del usuario* se almacenarán en un objeto que puedes definir como *variable de estado* del componente de React. Puedes utilizar dicho objeto para determinar si el usuario es válido.
+- Crea un manejador de eventos para el *envío del formulario*, no para el evento ~click~ del botón. Dicho manejador será el que realice la actualización del estado del componente.
+- Utiliza la visualización *condicional* junto con variables de estado para que se muestre u oculte el mensaje de error o los datos de usuario.
+- La petición a la API devolverá un error 404 si el usuario no existe.
+** Formato de la entrega
+- Cada alumno dispondrá de un repositorio en GitHub para su trabajo personal. Dicho repositorio se creará automáticamente al hacer clic en el enlace y aceptar la tarea (/assignment/).
+- Todos los archivos de la práctica se guardarán en el repositorio y se subirán a GitHub periódicamente. Es conveniente ir subiendo los cambios aunque no sean definitivos.
+- Para cualquier tipo de *duda o consulta* se pueden abrir ~Issues~ haciendo referencia al profesor mediante el texto ~@pedroprieto~ dentro del texto del ~Issue~.
+- Una vez *finalizada* la tarea se debe crear un ~Issue~ en el repositorio haciendo referencia al profesor incluyendo el texto ~@pedroprieto~ dentro del ~Issue~.
+  
