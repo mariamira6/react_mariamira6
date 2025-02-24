@@ -1,38 +1,58 @@
-.App {
+.contenedor {
+  max-width: 450px;
+  margin: 50px auto;
+  padding: 25px;
+  border-radius: 5px;
   text-align: center;
+  font-family: Montserrat;
+  background-color: white;
+  box-shadow: 2px 6px 6px black;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+input {
+  width: 70%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid gray;
+  border-radius: 5px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+button {
+  padding: 10px 15px;
+  margin-top:5px;
+  background-color: #4087ad;
   color: white;
+  border: 1px solid #75abc9;
+  border-radius: 5px;
+  transition: transform 0.3s ease-in;
 }
 
-.App-link {
-  color: #61dafb;
+button:hover {
+  background-color: #75abc9;
+  border: 1px solid #4087ad;
+  transform: scale(1.1);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.error {
+  color: red;
+}
+
+.datosUsuario {
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid gray;
+  border-radius: 5px;
+}
+
+.datosUsuario img {
+  width: 200px;
+  border-radius: 50%;
+}
+
+.datosUsuario a {
+  color: #75abc9;
+}
+
+.datosUsuario a:hover {
+  color: #4087ad;
 }
