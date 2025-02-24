@@ -60,6 +60,18 @@ function App() {
         />
         <button type="submit">Obtener datos</button>
       </form>
+
+      {estado.mensajeError && <p className="error">{estado.mensajeError}</p>}
+
+      {estado.usuarioEncontrado && (
+        <div className="datosUsuario">
+          <img src={estado.datos.avatar_url} alt="Avatar GitHub" />
+          <h2>{estado.datos.login}</h2>
+          <a href={estado.datos.html_url} target="_blank" rel="noopener noreferrer">
+            Ver perfil en GitHub
+          </a>
+        </div>
+      )}
     </div>
   );
 }
